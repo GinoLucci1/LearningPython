@@ -53,27 +53,53 @@ print (f"La suma de los numeros pares hasta 20 es: {suma_pares}")
 # La contraseña debe tener al menos 8 caracteres.
 # Usa un bucle while para seguir pidiendo la contraseña hasta que cumpla con los requisitos.
 # Si la contraseña es válida, imprime "Contraseña válida".
-print("\nEjercicio 4:")
+# print("\nEjercicio 4:")
 
-contraseña = ""
+# contraseña = ""
 
-while len (contraseña) <= 8:
-   contraseña = input("Introduce una contraseña (al menos 8 caracteres): ")
-if len(contraseña) < 8:
-    print("La contraseña debe tener al menos 8 caracteres. Inténtalo de nuevo.")
+# while len (contraseña) <= 8:
+#    contraseña = input("Introduce una contraseña (al menos 8 caracteres): ")
+# if len(contraseña) < 8:
+#     print("La contraseña debe tener al menos 8 caracteres. Inténtalo de nuevo.")
 
-print("Contraseña valida")
+# print("Contraseña valida")
 
 # Ejercicio 5: Tabla de multiplicar
 # Pide al usuario que introduzca un número.
-# Imprime la tabla de multiplicar de ese número (del 1 al 10) usando un bucle while.
-print("\nEjercicio 5:")
+# # Imprime la tabla de multiplicar de ese número (del 1 al 10) usando un bucle while.
+# print("\nEjercicio 5:")
 
-numero = 1
+# numero = int(input("Introduce un numero"))
+# multiplicador = 1
 
-while (numero) <
+# while multiplicador <= 10:
+#     resultado = numero * multiplicador
+#     print(f"{numero} x {multiplicador} = {resultado}")
+#     multiplicador += 1
+
+
 
 # Ejercicio 6: Números primos hasta N
 # Pide al usuario que introduzca un número entero positivo N.
 # Imprime todos los números primos menores o iguales que N usando un bucle while.
 print("\nEjercicio 6:")
+
+N = (int(input("Introduce un numero primo: ")))
+
+numero = 2
+
+while numero <= N:
+    es_primo = True
+    divisor = 2
+    
+    while divisor * divisor <= numero:
+        if numero % divisor == 0:
+            es_primo = False
+            break
+        divisor += 1
+
+    if es_primo:
+        print(numero)
+
+    numero += 1
+
